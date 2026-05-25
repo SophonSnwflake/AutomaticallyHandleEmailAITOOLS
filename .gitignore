@@ -1,0 +1,15 @@
+# 敏感配置
+.env
+
+# token 缓存（包含登录凭证）
+.email_agent_token.json
+
+# 报告输出
+email_reports/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 测试文件
+test.py
