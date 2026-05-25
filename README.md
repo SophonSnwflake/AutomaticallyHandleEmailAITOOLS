@@ -1,3 +1,4 @@
+<pre>
 这是一个自动阅读邮件并调用AI分析的脚本
 
 需要设置XJTLU的傻逼邮箱转发到你自己的163邮箱
@@ -109,3 +110,4 @@ python email_agent.py --count 30 --days 7
 
 
 
+</pre>
